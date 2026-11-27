@@ -1,0 +1,40 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "1. Launch Terminal CLI",
+      "type": "shell",
+      "command": ".\\venv\\Scripts\\python.exe cli\\main.py",
+      "presentation": {
+        "panel": "new",
+        "focus": true
+      }
+    },
+    {
+      "label": "2. Launch Desktop GUI (Tkinter)",
+      "type": "shell",
+      "command": ".\\venv\\Scripts\\python.exe gui.py",
+      "presentation": {
+        "panel": "new",
+        "focus": true
+      }
+    },
+    {
+      "label": "3. Launch Streamlit Web App",
+      "type": "shell",
+      "command": ".\\venv\\Scripts\\streamlit.exe run streamlit_app.py",
+      "presentation": {
+        "panel": "new",
+        "focus": true
+      }
+    },
+    {
+      "label": "4. Launch Full Web Dashboard (Backend + Frontend)",
+      "type": "shell",
+      "command": "cmd /c run.bat",
+      "presentation": {
+        "panel": "new"
+      }
+    }
+  ]
+}
